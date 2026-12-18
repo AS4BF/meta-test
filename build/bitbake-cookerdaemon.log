@@ -1,0 +1,59 @@
+49652 09:56:22.875168 --- Starting bitbake server pid 49652 at 2026-12-07 09:56:22.875142 ---
+49652 09:56:22.875871 Started bitbake server pid 49652
+49652 09:56:22.876014 Entering server connection loop
+49652 09:56:22.876517 Accepting [<socket.socket fd=6, family=1, type=1, proto=0, laddr=bitbake.sock>] ([])
+49652 09:56:22.878137 Processing Client
+49652 09:56:22.878288 Connecting Client
+49652 09:56:22.878871 Running command ['setFeatures', [2, 1]]
+49652 09:56:22.879065 Command Completed
+49652 09:56:22.879752 Running command ['updateConfig', {'halt': True, 'force': False, 'invalidate_stamp': None, 'dry_run': False, 'dump_signatures': [], 'extra_assume_provided': [], 'profile': False, 'prefile': [], 'postfile': [], 'server_timeout': None, 'nosetscene': False, 'setsceneonly': False, 'skipsetscene': False, 'runall': None, 'runonly': None, 'writeeventlog': None, 'build_verbose_shell': False, 'build_verbose_stdout': False, 'default_loglevel': 20, 'debug_domains': {}}, {'SHELL': '/usr/bin/bash', 'BB_ENV_PASSTHROUGH_ADDITIONS': 'ALL_PROXY BBPATH_EXTRA BB_LOGCONFIG BB_NO_NETWORK BB_NUMBER_THREADS BB_SETSCENE_ENFORCE BB_SRCREV_POLICY DISTRO FTPS_PROXY FTP_PROXY GIT_PROXY_COMMAND HTTPS_PROXY HTTP_PROXY MACHINE NO_PROXY PARALLEL_MAKE SCREENDIR SDKMACHINE SOCKS5_PASSWD SOCKS5_USER SSH_AGENT_PID SSH_AUTH_SOCK STAMPS_DIR TCLIBC TCMODE all_proxy ftp_proxy ftps_proxy http_proxy https_proxy no_proxy ', 'PWD': '/repo/LinuxTestSDK/meta-test/build', 'LOGNAME': 'lovvercases', 'HOME': '/home/lovvercases', 'BBPATH': '/repo/LinuxTestSDK/meta-test/build', 'USER': 'lovvercases', 'PATH': '/repo/LinuxTestSDK/openembedded-core/scripts:/repo/LinuxTestSDK/bitbake/bin:/home/lovvercases/.pyenv/shims:/home/lovvercases/.opencode/bin:/home/lovvercases/.cargo/bin:/usr/local/sbin:/usr/local/bin:/usr/bin:/opt/android-ndk:/opt/android-sdk/cmdline-tools/latest/bin:/opt/android-sdk/platform-tools:/opt/android-sdk/tools:/opt/android-sdk/tools/bin:/opt/cuda/bin:/opt/cuda/integration/nsight-compute:/opt/cuda/integration/nsight-systems:/var/lib/flatpak/exports/bin:/usr/lib/jvm/default/bin:/usr/bin/site_perl:/usr/bin/vendor_perl:/usr/bin/core_perl:/opt/rocm/bin', 'LC_ALL': 'en_US.UTF-8', 'COLORTERM': 'truecolor', 'PYENV_SHELL': 'bash', 'HYPRLAND_CMD': 'Hyprland --watchdog-fd 4', 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session2', 'XDG_MENU_PREFIX': 'arch-', 'XDG_BACKEND': 'wayland', 'VSSCRIPT_PATH': '/usr/lib/python3.14/site-packages/vapoursynth/libvsscript.so', 'JAVA_HOME': '/usr/lib/jvm/java-21-openjdk', 'GRADLE_HOME': '/usr/share/java/gradle', 'DTS_PATH': 'arch/arm64/boot/dts/', 'DESKTOP_SESSION': 'hyprland', 'KITTY_PID': '4280', 'HL_INITIAL_WORKSPACE_TOKEN': 'f19120c3-8572-4459-a6e8-90f928c46ec1', 'XCURSOR_SIZE': '24', 'ANDROID_NDK': '/opt/android-ndk', 'XDG_SEAT': 'seat0', 'XDG_SESSION_DESKTOP': 'Hyprland', 'XDG_SESSION_TYPE': 'wayland', 'KITTY_PUBLIC_KEY': '1:_6V%P<O~#DD{r!5xRY@vWGyRoxIg;SO`b5nTCzS+', 'MOTD_SHOWN': 'pam', 'LANG': 'en_US.UTF-8', '_JAVA_AWT_WM_NONREPARENTING': '1', 'XDG_CURRENT_DESKTOP': 'Hyprland', 'WAYLAND_DISPLAY': 'wayland-1', 'KITTY_WINDOW_ID': '1', 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0', 'ANDROID_NDK_HOME': '/opt/android-ndk', 'XDG_SESSION_CLASS': 'user', 'ANDROID_HOME': '/opt/android-sdk', 'PYTHONPATH': '/repo/LinuxTestSDK/bitbake/lib:', 'TERMINFO': '/usr/lib/kitty/terminfo', 'TERM': 'xterm-kitty', 'CUDA_PATH': '/opt/cuda', 'HYPRLAND_INSTANCE_SIGNATURE': '11cbc6c577b84ffb1edf4df3fc5b6128c3ae6947_1796617966_1473004094', 'DISPLAY': ':0', 'SHLVL': '1', 'MOZ_ENABLE_WAYLAND': '1', 'ANDROID_SDK_ROOT': '/opt/android-sdk', 'XDG_VTNR': '2', 'XDG_SESSION_ID': '2', 'ROCKCHIP_KERNEL': '/home/lovvercases/boards/rockchip-boards/kernel', 'ROCM_PATH': '/opt/rocm', 'DBX_CONTAINER_HOME_PREFIX': '/home/lovvercases/dbx', 'XDG_RUNTIME_DIR': '/run/user/1000', 'MKLROOT': '/opt/intel/oneapi/mkl/latest', 'PYENV_ROOT': '/home/lovvercases/.pyenv', 'DEBUGINFOD_URLS': 'https://debuginfod.archlinux.org ', 'NVCC_CCBIN': '/usr/bin/g++-14', 'OMP_NUM_THREADS': '6', 'ANDROID_NDK_ROOT': '/opt/android-ndk', 'XDG_DATA_DIRS': '/home/lovvercases/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share', 'NEWSET_KERNEL': '/home/lovvercases/build/linux', '__GLX_VENDOR_LIBRARY_NAME': 'nvidia', 'ANDROID_NDK_SYSROO': '/opt/android-ndk/toolchains/llvm/prebuilt/linux-x86_64/sysroot', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'BUILDDIR': '/repo/LinuxTestSDK/meta-test/build', 'HG': '/usr/bin/hg', 'MAIL': '/var/spool/mail/lovvercases', 'KITTY_INSTALLATION_DIR': '/usr/lib/kitty', 'OLDPWD': '/repo/LinuxTestSDK/meta-test', 'HYPRCURSOR_SIZE': '24', '_': '/repo/LinuxTestSDK/bitbake/bin/bitbake'}, ['/repo/LinuxTestSDK/bitbake/bin/bitbake', '-e', 'android-container']]
+49652 09:56:23.157216 Command Completed
+49652 09:56:23.157486 Running command ['getVariable', 'BBINCLUDELOGS']
+49652 09:56:23.157637 Command Completed
+49652 09:56:23.157744 Running command ['getVariable', 'BBINCLUDELOGS_LINES']
+49652 09:56:23.157837 Command Completed
+49652 09:56:23.157929 Running command ['getSetVariable', 'BB_CONSOLELOG']
+49652 09:56:23.158065 Command Completed
+49652 09:56:23.158157 Running command ['getSetVariable', 'BB_LOGCONFIG']
+49652 09:56:23.158277 Command Completed
+49652 09:56:23.159891 Running command ['getUIHandlerNum']
+49652 09:56:23.160083 Command Completed
+49652 09:56:23.160243 Running command ['setEventMask', 1, 20, {}, ['bb.runqueue.runQueueExitWait', 'bb.event.LogExecTTY', 'logging.LogRecord', 'bb.build.TaskFailed', 'bb.build.TaskBase', 'bb.event.ParseStarted', 'bb.event.ParseProgress', 'bb.event.ParseCompleted', 'bb.event.CacheLoadStarted', 'bb.event.CacheLoadProgress', 'bb.event.CacheLoadCompleted', 'bb.command.CommandFailed', 'bb.command.CommandExit', 'bb.command.CommandCompleted', 'bb.cooker.CookerExit', 'bb.event.MultipleProviders', 'bb.event.NoProvider', 'bb.runqueue.sceneQueueTaskStarted', 'bb.runqueue.runQueueTaskStarted', 'bb.runqueue.runQueueTaskFailed', 'bb.runqueue.sceneQueueTaskFailed', 'bb.event.BuildBase', 'bb.build.TaskStarted', 'bb.build.TaskSucceeded', 'bb.build.TaskFailedSilent', 'bb.build.TaskProgress', 'bb.event.ProcessStarted', 'bb.event.ProcessProgress', 'bb.event.ProcessFinished']]
+49652 09:56:23.160358 Command Completed
+49652 09:56:23.160460 Running command ['getVariable', 'BB_DEFAULT_TASK']
+49652 09:56:23.160549 Command Completed
+49652 09:56:23.160637 Running command ['setConfig', 'cmd', 'build']
+49652 09:56:23.160713 Command Completed
+49652 09:56:23.160823 Running command ['showEnvironmentTarget', ['android-container']]
+49652 09:56:23.160868 Command Completed
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+/repo/LinuxTestSDK/bitbake/lib/bb/fetch2/__init__.py:240: DeprecationWarning: 'count' is passed as positional argument
+  uri = re.sub("(?<=:)//(?!/)", "", uri, 1)
+49652 09:56:36.334287 Processing Client
+49652 09:56:36.334369 Disconnecting Client
+49652 09:56:36.334519 No timeout, exiting.
+49652 09:56:36.434864 Exiting
+49652 09:56:36.438743 Original lockfile contents: ['49652\n']
+49652 09:56:36.439169 Exiting as we could obtain the lock
+<sys>:0: ResourceWarning: unclosed file <_io.TextIOWrapper name='/repo/LinuxTestSDK/meta-test/build/bitbake-cookerdaemon.log' mode='a+' encoding='UTF-8'>

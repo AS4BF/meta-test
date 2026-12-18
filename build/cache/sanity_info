@@ -1,0 +1,4 @@
+SANITY_VERSION 1
+TMPDIR /repo/LinuxTestSDK/meta-test/build/tmp-glibc
+SSTATE_DIR /repo/LinuxTestSDK/meta-test/build/sstate-cache
+NATIVELSBSTRING arch

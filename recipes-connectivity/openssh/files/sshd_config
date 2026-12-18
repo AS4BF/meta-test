@@ -1,0 +1,8 @@
+# --- Dev Container Settings ---
+HostKey /etc/ssh/dev_keys/ssh_host_ed25519_key
+HostKey /etc/ssh/dev_keys/ssh_host_rsa_key
+PermitRootLogin yes
+PubkeyAuthentication yes
+PasswordAuthentication yes
+PermitEmptyPasswords yes
+PrintLastLog no

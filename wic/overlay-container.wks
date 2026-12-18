@@ -1,0 +1,5 @@
+bootloader --ptable gpt
+
+part / --source rootfs --fstype=ext4 --label lower_fs --align 4096
+
+part /data_rw --source rootfs --rootfs-dir=${RW_PARTION} --fstype=ext4 --label rw_fs --size 512M --align 4096
