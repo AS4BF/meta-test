@@ -17,4 +17,8 @@ RDEPENDS:${PN}-tools = " \
 	smartmontools \
 	hdparm \
 	sysstat \
+  libusbgx-examples \
+  libusbgx-config-install \
+  libgpiod-tools \
+  iperf3 \
 "

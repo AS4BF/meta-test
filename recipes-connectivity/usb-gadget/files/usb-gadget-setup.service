@@ -1,0 +1,13 @@
+[Unit]
+Description=USB Gadget CDC Setup
+After=sys-kernel-config.mount systemd-udev-settle.service
+Requires=sys-kernel-config.mount
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+EnvironmentFile=-/etc/default/usb-gadget
+ExecStart=/usr/sbin/usb-gadget.sh start
+
+[Install]
+WantedBy=multi-user.target
